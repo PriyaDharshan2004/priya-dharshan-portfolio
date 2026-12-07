@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of Priya Dharshan Maria — Computer Science graduate, manual QA tester, and offshore safety and scaffolding professional.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Priya Dharshan Maria | Professional Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1220; --panel: #111c2e; --panel2: #142238;
+      --text: #f4f7fb; --muted: #aab7c9; --gold: #d8b878;
+      --line: rgba(216,184,120,.22); --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: radial-gradient(ellipse at 80% 0%, #1b2b43 0, var(--bg) 45%);
+      color: var(--text); font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: auto; }
+    header { position: sticky; top: 0; z-index: 5; backdrop-filter: blur(16px); background: rgba(11,18,32,.86); border-bottom: 1px solid rgba(255,255,255,.08); }
+    nav { min-height: 68px; display: flex; justify-content: space-between; align-items: center; gap: 18px; }
+    .brand { font-weight: 800; letter-spacing: .08em; font-size: .95rem; }
+    .brand span { color: var(--gold); }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 20px; color: var(--muted); font-size: .88rem; }
+    .navlinks a:hover, .textlink:hover { color: var(--gold); }
+    .hero { padding: 92px 0 76px; display: grid; grid-template-columns: 1.45fr .75fr; align-items: center; gap: 48px; }
+    .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: .18em; font-size: .76rem; font-weight: 700; }
+    h1 { font-size: clamp(2.6rem, 6vw, 4.8rem); line-height: 1.05; letter-spacing: -.045em; margin: 16px 0 20px; }
+    h1 span { color: var(--gold); }
+    .lead { max-width: 680px; color: var(--muted); font-size: 1.08rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .btn { display: inline-block; padding: 12px 18px; border-radius: 8px; font-weight: 700; font-size: .9rem; border: 1px solid var(--line); }
+    .btn.primary { color: #111827; background: var(--gold); border-color: var(--gold); }
+    .btn.secondary { color: var(--text); background: rgba(255,255,255,.03); }
+    .profile-card { background: linear-gradient(150deg, #182941, #101a2a); border: 1px solid var(--line); border-radius: 18px; padding: 28px; box-shadow: 0 24px 70px rgba(0,0,0,.22); }
+    .monogram { width: 76px; height: 76px; border-radius: 18px; display: grid; place-items: center; background: rgba(216,184,120,.12); border: 1px solid var(--line); color: var(--gold); font-size: 1.5rem; font-weight: 800; }
+    .profile-card h2 { margin: 18px 0 4px; font-size: 1.25rem; }
+    .profile-card p { color: var(--muted); margin: 0; font-size: .93rem; }
+    .quick { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); display: grid; gap: 10px; color: var(--muted); font-size: .88rem; }
+    section { padding: 58px 0; border-top: 1px solid rgba(255,255,255,.07); }
+    .section-head { margin-bottom: 26px; }
+    .section-head h2 { margin: 5px 0 0; font-size: clamp(1.7rem, 4vw, 2.35rem); letter-spacing: -.025em; }
+    .section-head p { color: var(--muted); max-width: 700px; margin: 8px 0 0; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+    .card { background: rgba(17,28,46,.82); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; padding: 22px; }
+    .card h3 { margin: 0 0 7px; font-size: 1.08rem; }
+    .card p, .card li { color: var(--muted); font-size: .94rem; }
+    .card p { margin: 7px 0; }
+    .meta { color: var(--gold); font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+    ul.clean { margin: 10px 0 0; padding-left: 19px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 9px; }
+    .chip { padding: 8px 12px; border-radius: 999px; border: 1px solid var(--line); background: rgba(216,184,120,.06); color: #e9dfca; font-size: .86rem; }
+    .contact { background: linear-gradient(130deg, rgba(216,184,120,.1), rgba(17,28,46,.85)); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
+    .contact p { color: var(--muted); }
+    .textlink { color: var(--gold); overflow-wrap: anywhere; }
+    footer { padding: 26px 0 40px; color: #8290a4; font-size: .82rem; }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 28px, 620px); }
+      nav { align-items: flex-start; padding: 16px 0; flex-direction: column; }
+      .navlinks { gap: 12px 16px; }
+      .hero { padding: 62px 0 48px; grid-template-columns: 1fr; gap: 28px; }
+      .grid { grid-template-columns: 1fr; }
+      section { padding: 44px 0; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home">PRIYA <span>DHARSHAN</span></a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a>
+        <a href="#credentials">Credentials</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="home" class="wrap">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Professional Portfolio · Abu Dhabi, UAE</div>
+      <h1>Priya Dharshan<br><span>Maria</span></h1>
+      <p class="lead">Computer Science graduate with practical exposure to manual software testing and training in offshore safety and scaffolding. Interested in opportunities where I can contribute with a safety-focused mindset, careful documentation, teamwork and a willingness to learn.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:pdharshanwork@gmail.com">Contact Me</a>
+        <a class="btn secondary" href="#experience">Explore My Experience</a>
+      </div>
+    </div>
+    <aside class="profile-card">
+      <div class="monogram">PD</div>
+      <h2>Professional Profile</h2>
+      <p>Computer Science · Quality Assurance · Offshore Safety</p>
+      <div class="quick">
+        <div>⌖ Abu Dhabi, United Arab Emirates</div>
+        <div>✉ <a class="textlink" href="mailto:pdharshanwork@gmail.com">pdharshanwork@gmail.com</a></div>
+        <div>↗ <a class="textlink" href="https://www.linkedin.com/in/priya-dharshan-438347333/" target="_blank" rel="noopener">LinkedIn Profile</a></div>
+      </div>
+    </aside>
+  </div>
+
+  <section id="about">
+    <div class="section-head"><div class="eyebrow">01 · Introduction</div><h2>About Me</h2>
+      <p>I am a 2026 B.E. Computer Science and Engineering graduate. My experience includes a manual testing internship, where I worked with test cases, defect reporting and application checks. I have also completed training relevant to work management and offshore safety. I value clear communication, following procedures and learning from experienced teams.</p>
+    </div>
+    <div class="grid">
+      <article class="card"><div class="meta">Career interests</div><h3>Technology & Quality</h3><p>Manual QA testing, software quality assurance, test documentation and continued learning in automation and cloud technologies.</p></article>
+      <article class="card"><div class="meta">Career interests</div><h3>Safety & Offshore Operations</h3><p>Offshore scaffolding and safety-related opportunities, with a focus on following approved procedures and maintaining safe work practices.</p></article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="section-head"><div class="eyebrow">02 · Experience</div><h2>Work Experience</h2></div>
+    <article class="card">
+      <div class="meta">Internship · February–April 2026</div>
+      <h3>Manual Testing Intern — LogFuze, Chennai, India</h3>
+      <ul class="clean">
+        <li>Performed manual checks of web application functionality and user interface behaviour.</li>
+        <li>Prepared and executed test cases to validate expected application behaviour.</li>
+        <li>Documented defects with reproduction steps and expected-versus-actual results.</li>
+        <li>Used Excel to track test progress, bug status and testing updates.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="skills">
+    <div class="section-head"><div class="eyebrow">03 · Capabilities</div><h2>Skills</h2><p>A practical mix of technical, documentation and workplace skills.</p></div>
+    <div class="chips">
+      <span class="chip">Manual Software Testing</span><span class="chip">Test Case Preparation</span>
+      <span class="chip">Defect / Bug Reporting</span><span class="chip">UI & Functional Validation</span>
+      <span class="chip">Microsoft Excel (Basic)</span><span class="chip">HTML & Web Project Familiarity</span>
+      <span class="chip">Work Management System</span><span class="chip">Safety Awareness</span>
+      <span class="chip">Team Communication</span><span class="chip">Documentation</span>
+      <span class="chip">Tamil</span><span class="chip">English</span>
+    </div>
+  </section>
+
+  <section id="credentials">
+    <div class="section-head"><div class="eyebrow">04 · Training & Education</div><h2>Credentials</h2></div>
+    <div class="grid">
+      <article class="card"><div class="meta">Professional training</div><h3>WMS — Work Management System</h3><p>Completed full-package WMS training in November 2026. Certificate validity stated as 4 November 2026 to 4 November 2029.</p></article>
+      <article class="card"><div class="meta">Safety qualification</div><h3>OPITO BOSIET</h3><p>Offshore safety training completed. Add certificate number and expiry date if requested by an employer.</p></article>
+      <article class="card"><div class="meta">Scaffolding qualification</div><h3>CISRS Scaffolding</h3><p>Scaffolding certification completed. Exact level and validity can be added from the certificate.</p></article>
+      <article class="card"><div class="meta">Education · 2022–2026</div><h3>B.E. Computer Science & Engineering</h3><p>Ponjely College of Engineering · CGPA: 7.04</p><p>Higher Secondary (2022): 78.4% · Secondary (2020): 56%</p></article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-head"><div class="eyebrow">05 · Selected Work</div><h2>Projects</h2></div>
+    <article class="card">
+      <div class="meta">Web platform · In development</div>
+      <h3>THALYQON</h3>
+      <p>A UAE-focused digital platform concept. This project reflects my interest in building practical web experiences and organizing useful information for users.</p>
+      <p><a class="textlink" href="https://github.com/PriyaDharshan2004/THALYQON" target="_blank" rel="noopener">View project on GitHub ↗</a></p>
+    </article>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <div class="eyebrow">06 · Get in touch</div>
+      <h2>Let’s connect</h2>
+      <p>For job opportunities, professional discussions or requests for further information, please contact me through email or LinkedIn.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:pdharshanwork@gmail.com">pdharshanwork@gmail.com</a>
+        <a class="btn secondary" href="https://www.linkedin.com/in/priya-dharshan-438347333/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Priya Dharshan Maria · Professional Portfolio</div></footer>
+</body>
+</html>
